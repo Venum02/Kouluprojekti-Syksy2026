@@ -1,12 +1,15 @@
 # Kouluprojekti-Syksy2026
 
 Projektin nimi
+
 Projektin nimi ja kaikki siihen osallistuneet tekijät
 
 Demo-linkki:
+
 Pääset sivustolleni osoitteessa google.com
 
 Työmäärän jakautuminen
+
 Miten työ jaettiin? Kuka teki mitä?
 
 Sisällysluettelo:
