@@ -47,4 +47,73 @@ def valitse_taso():
         print("Nyt meni kyllä aivan mönkään. Siirräämme sinut helppoon vaikeustasoon")
         return hae_helppo()
 
-    
+#Tässä tapahtuu varsinaiset kysymykset. Oikeasta vastauksesta saa 1 pisteen. print(kysymys[0] tulostaa kysysymksen ja print(kysymys[1]) tulostaa vastauksen.
+
+def pelaa(kysymykset):
+
+    pisteet = 0
+
+    for kysymys in kysymykset:
+
+        print()
+        print(kysymys[0])
+
+        vastaus = input("Anna vastauksesi: ")
+
+        if vastaus == kysymys[1]:
+            print("Oikein!")
+            pisteet += 1
+
+        else:
+            print("Väärin")
+            print("Ei haittaa! Välillä mestaritkin epäonnistuu.")
+            print("Oikea vastaus oli:", kysymys[1])
+
+    return pisteet
+
+#Tämä tuo näkyville pistetaulukon
+
+def nayta_tulokset():
+
+    print()
+    print("Tässä on TULOKSET :D")
+
+    tiedosto = open("tulokset.txt", "r")
+
+    for rivi in tiedosto:
+        print(rivi)
+
+    tiedosto.close()
+
+#Tässä tehty silmukka, jonka avulla ohjelma toimii. Break komento on valinta "3" kohdassa. Muuten ohjelma toimii annettujen käskyjen mukaisesti.
+
+while True:
+
+    valinta = nayta_valikko()
+
+    if valinta == "1":
+
+        nimi = kysy_nimi()
+
+        kysymykset = valitse_taso()
+
+        pisteet = pelaa(kysymykset)
+
+        print()
+        print("Peli päättyi!")
+        print(nimi, "sait", pisteet, "pistettä.")
+
+        nayta_tulokset()
+
+    elif valinta == "2":
+
+        nayta_tulokset()
+
+    elif valinta == "3":
+
+        print("Kiitos pelaamisesta! Annathan meille palautetta, jotta voimme kehittää toimintaamme.")
+        break
+
+    else:
+
+        print("Virheellinen valinta.")
