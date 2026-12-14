@@ -60,7 +60,7 @@ def pelaa(kysymykset):
 
         vastaus = input("Anna vastauksesi: ")
 
-        if vastaus.lower() == kysymys[1].lover():
+        if vastaus.lower() == kysymys[1].lower():
             print("Oikein!")
             pisteet += 1
 
