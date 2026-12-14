@@ -1,51 +1,60 @@
 # Kouluprojekti-Syksy2026
 
-Projektin nimi
+Ohjelmointi projekti
 
-Projektin nimi ja kaikki siihen osallistuneet tekijät
+Ohjelmointi tietovisa Veeti Nummila, Lucas Nyman ja Severi Raittila
 
-Demo-linkki:
 
-Pääset sivustolleni osoitteessa google.com
 
 Työmäärän jakautuminen
 
-Miten työ jaettiin? Kuka teki mitä?
+Veeti ideoi ohjelmaa ja teki sen rakennetta. Lucas Nyman loi vuokaavion ja osallistui rakenteet tekoon. Severi tuli mukaan projektiin vähän myöhemmin ja teki hyvin rakennetta
 
-Sisällysluettelo:
-Tietoa sovelluksesta
+Mahtavan loistelias Tietovisa
+
+Interaktiivinen, komentorivipohjainen tietovisa Pythonilla.
+
+Mistä ohjelmassa on kysymys?
+
+Ohjelma on monipuolinen yleistietovisa, jossa pelaaja voi testata osaamistaan kolmella eri vaikeustasolla (helppo, keskitaso ja vaikea). Pelin tavoitteena on kerätä mahdollisimman monta pistettä ja tallentaa oma tulos tulostaululle.
+
+Mitä ohjelma tekee?
+
+* **Päävalikko:** Käyttäjä voi aloittaa uuden pelin, tarkastella aiempia tuloksia tai lopettaa ohjelman.
+* **Pelaajan tunnistus ja tason valinta:** Peli kysyy pelaajan nimen ja antaa valita halutun vaikeustason ennen kierroksen alkua.
+* **Kysymyskierros ja pisteytys:** Ohjelma esittää valitun tason kysymykset yksi kerrallaan, tarkistaa vastaukset (kirjainkoosta riippumatta), antaa välittömän palautteen ja laskee pisteet.
+* **Tulosten tallennus:** Pelin päätyttyä pelaajan nimi ja pistemäärä tallennetaan erilliseen tekstitiedostoon (`tulokset.txt`), josta ne voidaan lukea ja tulostaa milloin tahansa.
+
+Toteutus
+
+Ohjelma on toteutettu Pythonilla hyödyntäen kurssilla opittuja rakenteita:
+* **Modulaarisuus:** Ohjelma on jaettu pääohjelmaan main.py ja kysymyspankkiin kysymykset.py, josta kysymykset tuodaan funktioina.
+* **Tietorakenteet:** Kysymykset ja vastaukset on tallennettu sisäkkäisiin listoihin vaikeustasoittain.
+* **Ohjausrakenteet ja funktiot:** Pelin kulku on pilkottu selkeisiin funktioihin ja päävalikko pyörii `while`-silmukassa. Ehtolauseilla (`if-elif-else`) hallitaan valintoja ja vastausten tarkistusta.
+* **Tiedostonkäsittely:** Tulosten pysyvä tallennus ja lukeminen on toteutettu Pythonin tiedostonkäsittelykomennoilla (`open`, `write`, `read`).
+
+**Ohjelman käynnistys:**
+
+1. Kopioi koodi Githubista painamalla vihreää "code" nappia sekä "copy" nappia.
+
+2. Avaa VSC. Paina Ctrl + shift + p. Tämä avaa ylä hakukentän.
+
+3. Kirjoita Git: clone ja paina enter. Tämän jälkeen liitä kopioimasi linkki.
+
+4. Tämän jälkeen sovellus pyytää lupaa avata ohjelma työpöydälle ja voit hyväksyä sen.
+
+5. Pelin voit aloittaa painamalla oikeasta yläkulmasta "Run python file". Tällöin Terminaliin avautuu ohjelma ja vastaat siellä kysymyksiin.
+
 Kuvakaappaukset
-Teknologiat
-Asennus
-Suunnitelma / Vuokaavio
-Tila
-Lähteet ja tekijät
-Lisenssi
-Tietoa sovelluksesta
-[Projektin nimi] on sovellus, joka...
 
-Kuvakaappaukset
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksesta
-![Kirjoitus](https://unsplash.com/photos/VBPzRgd7gfc)
+Alapuolella vuokaaviosta tehty mallinnus.
 
-Kuva: Kelly Sikkema
+![alt text](image.png) 
 
-Teknologiat
-Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.
-Käytin seuraavia teknologioita: html, css, ...
+Käytimme Gemini ja Chatgpt tekoälyä ohjelman koodirakenteen suunnitteluun, koska meillä ei ollut aiempaa kokemusta semmoisen luonnista. Luonnostelimme itse eri vaiheita ja pyysimme tekoälyltä arviota niiden toiminnasta. Lisäksi ratkaisimme useita ongelmia tekoälyn avulla. 
 
-Suunnittelu
-Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän vuokaavio sovelluksen toiminnasta.
+Kehityksen aikana koetut haasteet 
 
-Tila
-[Projektin nimi] on vielä työn alla. Versio 2 julkaistaan pian.
+Projektin aikana kohtasimme versionhallintaan liittyvän haasteen: koska pelin tulokset tallentuivat suoraan Git-seurannassa olevaan `tulokset.txt`-tiedostoon, jokainen testipeli muutti tiedostoa paikallisesti. Kun teimme muutoksia ja synkronointeja samanaikaisesti, tämä aiheutti toistuvia yhdistämisristiriitoja (Merge Conflict).
 
-Lähteet ja tekijät
-Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse myös, jos käytit ChatGPT:tä tai muita tekoälytyökaluja ja miten ne auttoivat sinua.
-
-John Doe
-Beginners guide to BEM
-Lisenssi
-Valitse projektiisi sopiva lisenssi tämän ohjeen avulla.
-
-Esimerkki: MIT-lisenssi © tekijä
+Ratkaisimme ongelman luomalla projektiin `.gitignore`-tiedoston ja poistamalla `tulokset.txt`-tiedoston Gitin seurannasta promptilla (`git rm --cached`). Näin pelin tulostiedosto päivittyy edelleen paikallisesti reaaliajassa jokaisen pelikerran jälkeen, mutta ei enää sotke koodin versionhallintaa.
