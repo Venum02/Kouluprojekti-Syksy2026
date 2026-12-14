@@ -4,7 +4,7 @@ from kysymykset import hae_helppo
 from kysymykset import hae_keskitaso
 from kysymykset import hae_vaikea
 
-# Sitten teimme funktion "def nayta_valikko", jonka tehtävän on näyttää ohjelman päävalikko ja palauttaa käyttäjän valitsema valinta.
+#Sitten teimme funktion "def nayta_valikko", jonka tehtävän on näyttää ohjelman päävalikko ja palauttaa käyttäjän valitsema valinta.
 
 def nayta_valikko():
 
@@ -60,7 +60,7 @@ def pelaa(kysymykset):
 
         vastaus = input("Anna vastauksesi: ")
 
-        if vastaus == kysymys[1]:
+        if vastaus.lower() == kysymys[1].lower():
             print("Oikein!")
             pisteet += 1
 
@@ -71,15 +71,20 @@ def pelaa(kysymykset):
 
     return pisteet
 
+def tallenna_tulos(nimi, pisteet):
+    tiedosto = open("tulokset.txt", "a", encoding="utf-8")
+    tiedosto.write(nimi + " - " + str(pisteet) + " pistettä\n")
+    tiedosto.close()
+
 def nayta_tulokset():
 
     print()
-    print("Tässä on TULOKSET :D")
+    
 
-    tiedosto = open("tulokset.txt", "r")
+    tiedosto = open("tulokset.txt", "r", encoding="utf-8")
 
     for rivi in tiedosto:
-        print(rivi)
+        print(rivi.strip())
 
     tiedosto.close()
 
@@ -99,8 +104,10 @@ while True:
 
         print()
         print("Peli päättyi!")
+        print("Tässä on TULOKSET :D")
         print(nimi, "sait", pisteet, "pistettä.")
 
+        tallenna_tulos(nimi, pisteet)
         nayta_tulokset()
 
     elif valinta == "2":
