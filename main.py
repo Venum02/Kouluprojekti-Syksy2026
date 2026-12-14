@@ -71,8 +71,6 @@ def pelaa(kysymykset):
 
     return pisteet
 
-#Tämä tuo näkyville pistetaulukon
-
 def nayta_tulokset():
 
     print()
