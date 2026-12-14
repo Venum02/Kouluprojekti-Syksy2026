@@ -60,7 +60,7 @@ def pelaa(kysymykset):
 
         vastaus = input("Anna vastauksesi: ")
 
-        if vastaus == kysymys[1]:
+        if vastaus.lower() == kysymys[1].lover():
             print("Oikein!")
             pisteet += 1
 
@@ -70,6 +70,12 @@ def pelaa(kysymykset):
             print("Oikea vastaus oli:", kysymys[1])
 
     return pisteet
+
+def tallenna_tulos(nimi, pisteet):
+
+    tiedosto = open("tulokset.txt", "a", encoding="utf-8")
+    tiedosto.write(nimi + " - " + str(pisteet) + " pistettä\n")
+    tiedosto.close()
 
 def nayta_tulokset():
 
