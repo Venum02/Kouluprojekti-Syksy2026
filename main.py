@@ -72,7 +72,7 @@ def pelaa(kysymykset):
     return pisteet
 
 def tallenna_tulos(nimi, pisteet):
-
+    print("Tässä on TULOKSET :D")
     tiedosto = open("tulokset.txt", "a", encoding="utf-8")
     tiedosto.write(nimi + " - " + str(pisteet) + " pistettä\n")
     tiedosto.close()
@@ -80,7 +80,7 @@ def tallenna_tulos(nimi, pisteet):
 def nayta_tulokset():
 
     print()
-    print("Tässä on TULOKSET :D")
+    
 
     tiedosto = open("tulokset.txt", "r")
 
