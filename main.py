@@ -71,10 +71,14 @@ def pelaa(kysymykset):
 
     return pisteet
 
+#Tämä funktio tallentaa nimen ja pisteet "tulokset.txt" tiedostoon.
+
 def tallenna_tulos(nimi, pisteet):
     tiedosto = open("tulokset.txt", "a", encoding="utf-8")
     tiedosto.write(nimi + " - " + str(pisteet) + " pistettä\n")
     tiedosto.close()
+
+#Tämä funktio tuo tulokset.txt tiedostosta tiedot pääohjelmaan.
 
 def nayta_tulokset():
 

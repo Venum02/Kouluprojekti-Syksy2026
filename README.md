@@ -53,7 +53,7 @@ Alapuolella vuokaaviosta tehty mallinnus.
 
 Käytimme Gemini ja Chatgpt tekoälyä ohjelman koodirakenteen suunnitteluun, koska meillä ei ollut aiempaa kokemusta semmoisen luonnista. Luonnostelimme itse eri vaiheita ja pyysimme tekoälyltä arviota niiden toiminnasta. Lisäksi ratkaisimme useita ongelmia tekoälyn avulla. 
 
-Kehityksen aikana koetut haasteet 
+**Kehityksen aikana koetut haasteet** 
 
 Projektin aikana kohtasimme versionhallintaan liittyvän haasteen: koska pelin tulokset tallentuivat suoraan Git-seurannassa olevaan `tulokset.txt`-tiedostoon, jokainen testipeli muutti tiedostoa paikallisesti. Kun teimme muutoksia ja synkronointeja samanaikaisesti, tämä aiheutti toistuvia yhdistämisristiriitoja (Merge Conflict).
 
