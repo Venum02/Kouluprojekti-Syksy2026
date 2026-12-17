@@ -10,6 +10,8 @@ Työmäärän jakautuminen
 
 Veeti ideoi ohjelmaa ja teki sen rakennetta. Lucas Nyman loi vuokaavion ja osallistui rakenteet tekoon. Severi tuli mukaan projektiin vähän myöhemmin ja teki hyvin rakennetta
 
+Ohjelman nimi
+
 Mahtavan loistelias Tietovisa
 
 Interaktiivinen, komentorivipohjainen tietovisa Pythonilla.
@@ -23,15 +25,15 @@ Mitä ohjelma tekee?
 * **Päävalikko:** Käyttäjä voi aloittaa uuden pelin, tarkastella aiempia tuloksia tai lopettaa ohjelman.
 * **Pelaajan tunnistus ja tason valinta:** Peli kysyy pelaajan nimen ja antaa valita halutun vaikeustason ennen kierroksen alkua.
 * **Kysymyskierros ja pisteytys:** Ohjelma esittää valitun tason kysymykset yksi kerrallaan, tarkistaa vastaukset (kirjainkoosta riippumatta), antaa välittömän palautteen ja laskee pisteet.
-* **Tulosten tallennus:** Pelin päätyttyä pelaajan nimi ja pistemäärä tallennetaan erilliseen tekstitiedostoon (`tulokset.txt`), josta ne voidaan lukea ja tulostaa milloin tahansa.
+* **Tulosten tallennus:** Pelin päätyttyä pelaajan nimi ja pistemäärä tallennetaan erilliseen tekstitiedostoon (tulokset.txt), josta ne voidaan lukea ja tulostaa milloin tahansa.
 
 Toteutus
 
 Ohjelma on toteutettu Pythonilla hyödyntäen kurssilla opittuja rakenteita:
 * **Modulaarisuus:** Ohjelma on jaettu pääohjelmaan main.py ja kysymyspankkiin kysymykset.py, josta kysymykset tuodaan funktioina.
 * **Tietorakenteet:** Kysymykset ja vastaukset on tallennettu sisäkkäisiin listoihin vaikeustasoittain.
-* **Ohjausrakenteet ja funktiot:** Pelin kulku on pilkottu selkeisiin funktioihin ja päävalikko pyörii `while`-silmukassa. Ehtolauseilla (`if-elif-else`) hallitaan valintoja ja vastausten tarkistusta.
-* **Tiedostonkäsittely:** Tulosten pysyvä tallennus ja lukeminen on toteutettu Pythonin tiedostonkäsittelykomennoilla (`open`, `write`, `read`).
+* **Ohjausrakenteet ja funktiot:** Pelin kulku on pilkottu selkeisiin funktioihin ja päävalikko pyörii while-silmukassa. Ehtolauseilla (if-elif-else) hallitaan valintoja ja vastausten tarkistusta.
+* **Tiedostonkäsittely:** Tulosten pysyvä tallennus ja lukeminen on toteutettu Pythonin tiedostonkäsittelykomennoilla (open, write, read).
 
 **Ohjelman käynnistys:**
 
@@ -55,6 +57,6 @@ Käytimme Gemini ja Chatgpt tekoälyä ohjelman koodirakenteen suunnitteluun, ko
 
 **Kehityksen aikana koetut haasteet** 
 
-Projektin aikana kohtasimme versionhallintaan liittyvän haasteen: koska pelin tulokset tallentuivat suoraan Git-seurannassa olevaan `tulokset.txt`-tiedostoon, jokainen testipeli muutti tiedostoa paikallisesti. Kun teimme muutoksia ja synkronointeja samanaikaisesti, tämä aiheutti toistuvia yhdistämisristiriitoja (Merge Conflict).
+Projektin aikana kohtasimme versionhallintaan liittyvän haasteen: koska pelin tulokset tallentuivat suoraan Git-seurannassa olevaan `tulokset.txt-tiedostoon, jokainen testipeli muutti tiedostoa paikallisesti. Kun teimme muutoksia ja synkronointeja samanaikaisesti, tämä aiheutti toistuvia yhdistämisristiriitoja (Merge Conflict).
 
-Ratkaisimme ongelman luomalla projektiin `.gitignore`-tiedoston ja poistamalla `tulokset.txt`-tiedoston Gitin seurannasta promptilla (`git rm --cached`). Näin pelin tulostiedosto päivittyy edelleen paikallisesti reaaliajassa jokaisen pelikerran jälkeen, mutta ei enää sotke koodin versionhallintaa.
+Ratkaisimme ongelman luomalla projektiin .gitignore-tiedoston ja poistamalla tulokset.txt-tiedoston Gitin seurannasta promptilla (git rm --cached). Näin pelin tulostiedosto päivittyy edelleen paikallisesti reaaliajassa jokaisen pelikerran jälkeen, mutta ei enää sotke koodin versionhallintaa.
