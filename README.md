@@ -60,3 +60,5 @@ Käytimme Gemini ja Chatgpt tekoälyä ohjelman koodirakenteen suunnitteluun, ko
 Projektin aikana kohtasimme versionhallintaan liittyvän haasteen: koska pelin tulokset tallentuivat suoraan Git-seurannassa olevaan `tulokset.txt-tiedostoon, jokainen testipeli muutti tiedostoa paikallisesti. Kun teimme muutoksia ja synkronointeja samanaikaisesti, tämä aiheutti toistuvia yhdistämisristiriitoja (Merge Conflict).
 
 Ratkaisimme ongelman luomalla projektiin .gitignore-tiedoston ja poistamalla tulokset.txt-tiedoston Gitin seurannasta promptilla (git rm --cached). Näin pelin tulostiedosto päivittyy edelleen paikallisesti reaaliajassa jokaisen pelikerran jälkeen, mutta ei enää sotke koodin versionhallintaa.
+
+**https://youtu.be/mYnmxgBb7eU** Linkki videoon
