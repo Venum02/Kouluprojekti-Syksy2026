@@ -6,28 +6,28 @@ Ohjelmointi tietovisa Veeti Nummila, Lucas Nyman ja Severi Raittila
 
 
 
-Työmäärän jakautuminen
+**Työmäärän jakautuminen**
 
 Veeti ideoi ohjelmaa ja teki sen rakennetta. Lucas Nyman loi vuokaavion ja osallistui rakenteet tekoon. Severi tuli mukaan projektiin vähän myöhemmin ja teki hyvin rakennetta
 
-Ohjelman nimi
+**Ohjelman nimi**
 
 Mahtavan loistelias Tietovisa
 
 Interaktiivinen, komentorivipohjainen tietovisa Pythonilla.
 
-Mistä ohjelmassa on kysymys?
+**Mistä ohjelmassa on kysymys?**
 
 Ohjelma on monipuolinen yleistietovisa, jossa pelaaja voi testata osaamistaan kolmella eri vaikeustasolla (helppo, keskitaso ja vaikea). Pelin tavoitteena on kerätä mahdollisimman monta pistettä ja tallentaa oma tulos tulostaululle.
 
-Mitä ohjelma tekee?
+**Mitä ohjelma tekee?**
 
 * **Päävalikko:** Käyttäjä voi aloittaa uuden pelin, tarkastella aiempia tuloksia tai lopettaa ohjelman.
 * **Pelaajan tunnistus ja tason valinta:** Peli kysyy pelaajan nimen ja antaa valita halutun vaikeustason ennen kierroksen alkua.
 * **Kysymyskierros ja pisteytys:** Ohjelma esittää valitun tason kysymykset yksi kerrallaan, tarkistaa vastaukset (kirjainkoosta riippumatta), antaa välittömän palautteen ja laskee pisteet.
 * **Tulosten tallennus:** Pelin päätyttyä pelaajan nimi ja pistemäärä tallennetaan erilliseen tekstitiedostoon (tulokset.txt), josta ne voidaan lukea ja tulostaa milloin tahansa.
 
-Toteutus
+**Toteutus**
 
 Ohjelma on toteutettu Pythonilla hyödyntäen kurssilla opittuja rakenteita:
 * **Modulaarisuus:** Ohjelma on jaettu pääohjelmaan main.py ja kysymyspankkiin kysymykset.py, josta kysymykset tuodaan funktioina.
@@ -47,7 +47,7 @@ Ohjelma on toteutettu Pythonilla hyödyntäen kurssilla opittuja rakenteita:
 
 5. Pelin voit aloittaa painamalla oikeasta yläkulmasta "Run python file". Tällöin Terminaliin avautuu ohjelma ja vastaat siellä kysymyksiin.
 
-Kuvakaappaukset
+**Kuvakaappaukset**
 
 Alapuolella vuokaaviosta tehty mallinnus.
 
